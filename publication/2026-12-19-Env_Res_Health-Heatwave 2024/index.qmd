@@ -1,0 +1,29 @@
+---
+title: "In situ environmental, physiological, perceptual and behavioral responses of older adults during a heatwave"
+author: 
+- name: Luc Souilla
+  orcid: 0000-0002-5773-1440
+- KarLee Lefebvre
+- David Kaiser
+- Daniel Gagnon
+- Nicholas Ravanelli
+
+date: '2026-12-15'
+slug: tbi-definitions
+image: featured.jpg
+categories:
+  - Indoor heat
+  - Older adults
+  - Heatwave
+description: "Environmental Research Health"
+links:
+- icon: file-richtext-fill
+  name: Publication
+  url: https://iopscience.iop.org/article/10.1088/2752-5309/aecd14
+---
+
+
+## Objective
+These findings suggest that a 3-day heatwave can alter the perceptual responses of older adults living in social housing, whereas physiological and behavioral responses showed no significant change. To enhance the generalizability of these findings, further research should include different intensities and durations of heatwave periods across different locations, targeting vulnerable older adults who have less access to air conditioning. 
+
+![](featured.jpg){fig-alt=""}

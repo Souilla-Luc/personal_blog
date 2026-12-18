@@ -1,0 +1,36 @@
+---
+title: "Interview on Global Health Symposium"
+author: Luc Souilla
+date: 2026-12-15
+slug: danemark-2026
+image: featured.png
+categories:
+  - Congress
+  - Indoor Heat
+  - Heat vulnerability
+  - Heatwaves
+subtitle: "Short interview on Global Health Symposium"
+description: ''
+links:
+- icon: video
+  name: Access to my presentation
+  url: https://youtu.be/Ut-SIqPXam8{target="_blank"}
+- icon: book-open
+  name: Article on the event
+  url: https://globalhealth.ku.dk/news/2026/climate-change-extreme-heat-and-health-from-evidence-to-action/
+
+---
+
+
+## Purpose of the Global Health Symposium
+
+Across three days of presentations, rapid-fire talks and workshops, one message resonated clearly: heatwaves are not just meteorological events - they manifest as a major health crisis and is a matter of justice. Addressing heat and health requires interdisciplinarity to be able to unpack the problem and create health sector preparedness. Further, we need political will to put these solutions into practice.
+
+
+## Personal feelings on the event
+
+This event was truly one of the highlights of my year. It is rare to have an entire week dedicated to a topic as specific as extreme heat and its effects on health. As thermal physiologist, I don't often get the opportunity to engage with other research perspectives, including qualitative approaches, climate justice frameworks, and field-based research. This event changed that. Bringing together early-career and established researchers from around the world, it created a uniquely rich environment for learning, exchange, and collaboration. The workshops in particular were invaluable, allowing us to share our respective expertise and explore new angles on one of the most pressing public health challenges of our time. And to top it all off, the entire week-long event was completely free of charge.
+
+## How can I access all the presentations?
+
+My presentation is now available online [here](https://youtu.be/Ut-SIqPXam8).

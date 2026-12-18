@@ -1,0 +1,29 @@
+---
+title: "Extreme heat and health: addressing blind spots through a social equity lens"
+author: 
+- Nick Baumgart
+- Carolina P. Marghidan
+- ...
+- name: Luc Souilla
+  orcid: 0000-0002-5773-1440
+- ...
+- Emmanuel Raju
+date: '2026-12-16'
+slug: tbi-definitions
+image: featured.jpg
+categories:
+  - heat exposure
+  - social equity
+  - Symposium
+description: "The Lancet Planetary Health"
+links:
+- icon: file-richtext-fill
+  name: Publication
+  url: https://www.sciencedirect.com/science/article/pii/S2542519626001476?via%3Dihub
+---
+
+
+## Objective
+Drawing on discussions from the Symposium on Extreme Heat and Health in the Context of Climate Change, we identify selected blind spots in current heat–health agendas. We argue for a shift towards understanding heat as a cumulative physiological and social stressor and call for research agendas to adopt a social equity lens to address blind spots in their social complexities. We highlight a selection of blind spots such as overlooked living and social settings, heat as an occupational health hazard, gendered impacts and experiences, and implications for heat–health governance. Addressing these blind spots requires interdisciplinary, longitudinal, and community-centered research that captures diverse experiences and contexts. 
+
+![](featured.jpg){fig-alt=""}
