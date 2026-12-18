@@ -10,7 +10,7 @@ author:
 
 date: '2026-12-15'
 slug: tbi-definitions
-image: featured.jpg
+image: featured.png
 categories:
   - Indoor heat
   - Older adults
@@ -26,4 +26,4 @@ links:
 ## Objective
 These findings suggest that a 3-day heatwave can alter the perceptual responses of older adults living in social housing, whereas physiological and behavioral responses showed no significant change. To enhance the generalizability of these findings, further research should include different intensities and durations of heatwave periods across different locations, targeting vulnerable older adults who have less access to air conditioning. 
 
-![](featured.jpg){fig-alt=""}
+![](featured.png){fig-alt=""}
