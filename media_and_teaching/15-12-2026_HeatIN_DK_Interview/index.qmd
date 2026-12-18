@@ -3,7 +3,7 @@ title: "Interview on Global Health Symposium"
 author: Luc Souilla
 date: 2026-12-15
 slug: danemark-2026
-image: featured.png
+image: featured.jpg
 categories:
   - Congress
   - Indoor Heat
